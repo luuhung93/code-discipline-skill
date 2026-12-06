@@ -1,6 +1,9 @@
 ---
 name: code-discipline-skill
-description: Use when fixing, refactoring, or extending an existing codebase, especially when local rules, unrelated work, oversized modules, or uncertain test coverage affect the change.
+description: >
+  Use when implementing features, fixing bugs, refactoring, changing architecture,
+  or reviewing code. Follow repository rules, keep changes focused, preserve
+  existing behavior unless the task requires changing it, and verify the result.
 ---
 
 # Code Discipline
