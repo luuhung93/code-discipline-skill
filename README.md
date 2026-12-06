@@ -4,6 +4,22 @@ A skill for Codex, Antigravity CLI, and Claude Code that helps agents understand
 
 ## Install in Codex
 
+Install it for your user account with Node.js and `npx`:
+
+```bash
+npx skills add luuhung93/code-discipline-skill --skill code-discipline-skill -g -a codex
+```
+
+To install for one project, run the same command from the project root and omit `-g`. If Codex does not list the skill after installation, restart Codex.
+
+To update a global installation managed by `npx skills`:
+
+```bash
+npx skills update code-discipline-skill -g
+```
+
+### Manual installation
+
 Clone the skill into your user skills directory.
 
 ```bash
@@ -11,7 +27,7 @@ mkdir -p ~/.agents/skills
 git clone https://github.com/luuhung93/code-discipline-skill.git ~/.agents/skills/code-discipline-skill
 ```
 
-To install it for just one project, put the skill folder under that project's `.agents/skills/` directory. If Codex does not list the skill after installation, restart the session.
+For a manual project installation, put the skill folder under that project's `.agents/skills/` directory.
 
 ## Install in Antigravity CLI
 
