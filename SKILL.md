@@ -4,6 +4,7 @@ description: >
   Use when implementing features, fixing bugs, refactoring, changing architecture,
   or reviewing code. Follow repository rules, keep changes focused, preserve
   existing behavior unless the task requires changing it, and verify the result.
+license: MIT
 ---
 
 # Code Discipline

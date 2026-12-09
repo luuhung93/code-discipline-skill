@@ -1,16 +1,24 @@
 # code-discipline-skill
 
+[![skills.sh](https://skills.sh/b/luuhung93/code-discipline-skill)](https://www.skills.sh/luuhung93/code-discipline-skill/code-discipline-skill)
+
 A skill for Codex, Antigravity CLI, and Claude Code that helps agents understand existing code, make focused changes, and verify behavior.
 
 ## Install
 
-Install it for your user account with Node.js and `npx`:
+The `skills` CLI requires Node.js 22.20 or later. Run this from your project to select the agents you want to install to.
+
+```bash
+npx skills add luuhung93/code-discipline-skill
+```
+
+To install for your user account across projects, use `-g`. You can select agents explicitly with `-a`.
 
 ```bash
 npx skills add luuhung93/code-discipline-skill --skill code-discipline-skill -g -a codex antigravity-cli claude-code
 ```
 
-Keep only the agents you use after `-a`. To install for one project, run the command from the project root and omit `-g`. If your agent does not list the skill after installation, restart it.
+Keep only the agents you use after `-a`. If your agent does not list the skill after installation, restart it.
 
 ## Update
 
